@@ -7,6 +7,7 @@ AI Engineer specializing in designing, building, and deploying Generative AI sys
 🟢 **Open to:** Remote & Hybrid AI Engineer Roles (India, Global Remote)
 
 ## 🚀 Core AI Focus
+**Network & Cloud Advantage:** Hands-on NOC/network troubleshooting experience informs grounded RAG citations, log ingestion, and guardrails.
 - **RAG & Vector Retrieval:** Document ingestion, semantic/recursive chunking, and vector search using Amazon OpenSearch Serverless, Pinecone, FAISS, ChromaDB, and Milvus.
 - **Agentic Workflows:** Multi-agent orchestration and tool routing with LangGraph, CrewAI, and Strands Agents SDK.
 - **LLM Integration & Guardrails:** Amazon Bedrock, AWS SageMaker, OpenAI API, structured prompt guardrails, and grounded response pipelines.
